@@ -69,11 +69,12 @@ function handleSubmit(event: FormEvent<HTMLFormElement>) {
             Ön Üyelik Başvurusu
           </h3>
 
-          <form
-            onSubmit={handleSubmit}
-            onChange={() => setSubmitted(false)}
-            className="mt-8 flex flex-col gap-5"
-          >
+      <form
+  method="post"
+  onSubmit={handleSubmit}
+  onChange={() => setSubmitted(false)}
+  className="mt-8 flex flex-col gap-5"
+>
             <div>
               <label htmlFor="fullName" className="mb-2 block text-sm">
                 Ad Soyad

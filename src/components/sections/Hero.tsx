@@ -9,7 +9,7 @@ export default function Hero() {
     >
       {/* Background */}
       <img
-        src="images/hero-bg.png"
+       src="/images/hero-bg.webp"
         alt=""
         aria-hidden="true"
         fetchPriority="high"

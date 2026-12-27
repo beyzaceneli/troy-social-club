@@ -4,6 +4,7 @@ import About from "./components/sections/About";
 import Faq from "./components/sections/Faq";
 import Hero from "./components/sections/Hero";
 import Membership from "./components/sections/Membership";
+import WhatsappButton from "./components/ui/WhatsappButton";
 
 function App() {
   return (
@@ -17,6 +18,8 @@ function App() {
         <Faq/>
       </main>
       <Footer/>
+      <WhatsappButton/>
+
     </>
   );
 }
